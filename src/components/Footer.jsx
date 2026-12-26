@@ -50,7 +50,16 @@ function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col gap-3 border-t border-line pt-6 text-xs text-muted sm:flex-row sm:items-center sm:justify-between">
-          <p dir="ltr" className="rtl:text-right">© {new Date().getFullYear()} Ahmed Hashem Al Naji</p>
+          <div className="flex items-center gap-3">
+            <a
+              href="#home"
+              aria-label={t.footer.backToTop}
+              className="shrink-0 rounded-full transition duration-300 ease-[cubic-bezier(0.34,1.56,0.64,1)] hover:shadow-[0_0_18px_rgba(255,178,36,0.45)] motion-safe:hover:-translate-y-1 motion-safe:hover:-rotate-12"
+            >
+              <img src="/favicon.svg" alt="" width="40" height="40" className="size-10" />
+            </a>
+            <p dir="ltr">© {new Date().getFullYear()} Ahmed Hashem Al Naji</p>
+          </div>
           <a href="#home" className="transition hover:text-accent">
             {t.footer.backToTop}
           </a>
