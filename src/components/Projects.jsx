@@ -37,8 +37,8 @@ function ProjectCard({ project, number, featured = false, onOpen }) {
       onClick={() => onOpen(project)}
       aria-label={t.projects.openLabel + project.title}
       className={
-        "group block h-full w-full border border-line bg-panel text-start transition hover:border-accent/60 " +
-        (featured ? "lg:grid lg:grid-cols-[1.1fr_0.9fr]" : "")
+        "group h-full w-full border border-line bg-panel text-start transition hover:border-accent/60 " +
+        (featured ? "block lg:grid lg:grid-cols-[1.1fr_0.9fr]" : "flex flex-col")
       }
     >
       <div className={"border-b border-line bg-bg " + (featured ? "lg:border-b-0 lg:border-e" : "")}>

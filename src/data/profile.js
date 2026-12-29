@@ -13,7 +13,7 @@ export const profile = {
     degree: "Computer Engineering",
     university: "Islamic University of Gaza",
     years: "2021–2027",
-    status: "One semester to graduation",
+    status: "Graduating January 2027",
   },
   contact: {
     email: "ahalnaji002@gmail.com",

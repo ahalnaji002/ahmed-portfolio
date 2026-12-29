@@ -1,5 +1,72 @@
 export const projects = [
   {
+    id: "hcms",
+    title: "Healthcare Conflict Management System",
+    category: "Graduation Project",
+
+    role: "Full-Stack Developer & Team Lead",
+
+    overview:
+      "A healthcare coordination platform connecting patients, doctors, NGOs, and administrators through registration, medical records, care assignments, and treatment workflows.",
+
+    description:
+      "A healthcare platform for coordinating care during conflict: a REST API with 118 operations and a bilingual React frontend, backed by 600+ automated tests.",
+
+    challenge:
+      "Coordinate patients, clinicians, NGOs, and administrators while protecting role-specific medical information and keeping care workflows connected.",
+
+    solution:
+      "Built the REST API with Express 5, MySQL and Knex.js, with JWT and role and ownership-based authorization, and developed most of the Arabic/English React frontend. Led a 4-member team.",
+
+    features: [
+      "Patient, doctor, and NGO registration with admin review",
+      "Role-based access and doctor-patient assignments",
+      "Medical records and doctor-owned notes",
+      "Continuing-care treatment plans, medications, and appointments",
+      "Transactional workflows on a MySQL database",
+      "Arabic/English interface with light and dark themes",
+      "Playwright browser tests and GitHub Actions CI",
+    ],
+
+    tech: ["Node.js", "Express.js", "MySQL", "Knex.js", "React", "Tailwind CSS", "JWT", "Playwright"],
+
+    image: "/projects/hcms.png",
+
+    githubBackend: "https://github.com/ahalnaji002/HCMS-Backend",
+    githubFrontend: "https://github.com/ahalnaji002/HCMS-Frontend",
+
+    featured: true,
+  },
+
+  {
+    id: "gaza-talent-connect",
+    title: "Gaza Talent Connect",
+    category: "Backend System",
+    role: "Backend Developer",
+    overview:
+      "A backend API for showcasing student talent in Gaza. Students manage their own profiles, skills and projects, visitors browse published profiles, and companies send private written feedback.",
+    description:
+      "A NestJS and TypeScript API with 20 endpoints for student profiles, skills, projects and company feedback, documented with Swagger and covered by 100+ automated tests.",
+    challenge:
+      "Letting students be discovered publicly without exposing private account data, and keeping each account limited to what its role allows.",
+    solution:
+      "Built the API with JWT authentication and role-based access, PostgreSQL through Prisma, hidden-by-default profiles, OpenAPI documentation and Jest and Supertest tests.",
+    features: [
+      "Student profiles, skills and projects",
+      "Public discovery of published profiles only",
+      "Private company feedback",
+      "JWT authentication and role-based access",
+      "Swagger / OpenAPI documentation",
+      "100+ automated tests",
+    ],
+    tech: ["NestJS", "TypeScript", "PostgreSQL", "Prisma", "JWT", "Swagger", "Jest", "Supertest"],
+    image: "/projects/gaza-talent-connect.png",
+    liveDemo: "https://gaza-talent-connect-web.onrender.com/",
+    github: "https://github.com/ahalnaji002/gaza-talent-connect",
+    featured: true,
+  },
+
+  {
     id: "salman-family",
     title: "Salman Family Registry",
     category: "Web Application",
@@ -30,43 +97,6 @@ export const projects = [
     image: "/projects/salman.webp",
 
     liveDemo: "https://salman-family.com/",
-
-    featured: true,
-  },
-
-  {
-    id: "hcms",
-    title: "Healthcare Conflict Management System",
-    category: "Graduation Project",
-
-    role: "Project Manager & Backend Developer",
-
-    overview:
-      "A healthcare coordination platform connecting patients, doctors, NGOs, and administrators through registration, medical records, care assignments, and treatment workflows.",
-
-    description:
-      "A healthcare platform for coordinating care during conflict. The current build uses separate React/Vite frontend and Node/Express backend repositories.",
-
-    challenge:
-      "Coordinate patients, clinicians, NGOs, and administrators while protecting role-specific medical information and keeping care workflows connected.",
-
-    solution:
-      "Designed a MySQL-backed REST API with transactional registration and review workflows, role-based access control, and doctor-patient care management.",
-
-    features: [
-      "Patient, doctor, and NGO registration with admin review",
-      "Role-based access and doctor-patient assignments",
-      "Medical records and doctor-owned notes",
-      "Continuing-care treatment plans, medications, and appointments",
-      "Transactional workflows across a 19-table MySQL schema",
-    ],
-
-    tech: ["React", "Vite", "Node.js", "Express.js", "MySQL", "Knex.js", "JWT", "Axios"],
-
-    image: "/projects/hcms.png",
-
-    githubBackend: "https://github.com/ahalnaji002/HCMS-Backend",
-    githubFrontend: "https://github.com/ahalnaji002/HCMS-Frontend",
 
     featured: true,
   },
